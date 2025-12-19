@@ -1,0 +1,7 @@
+name = "my-cloaker"
+main = "index.js"
+compatibility_date = "2025-12-19"
+
+[[kv_namespaces]]
+binding = "CLIENT_KV"
+id = ""  # We'll fill this later
